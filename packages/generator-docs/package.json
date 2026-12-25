@@ -1,6 +1,6 @@
 {
   "name": "@newel/generator-docs",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "description": "Markdown docs + GDPR data map generator for newel",
   "keywords": [
     "newel",

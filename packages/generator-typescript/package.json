@@ -1,6 +1,6 @@
 {
   "name": "@newel/generator-typescript",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "description": "TypeScript + Zod schema generator for newel",
   "keywords": [
     "newel",
