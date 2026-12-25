@@ -1,6 +1,6 @@
 {
   "name": "rest-api-example",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "private": true,
   "description": "Worked example: order management REST API using newel",
   "scripts": {

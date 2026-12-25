@@ -1,6 +1,6 @@
 {
   "name": "@newel/generator-wiki",
-  "version": "0.0.3",
+  "version": "0.0.4",
   "description": "VitePress-compatible wiki generator for newel — player-facing Markdown from the fabric IR",
   "keywords": [
     "newel",
